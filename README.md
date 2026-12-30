@@ -36,18 +36,18 @@ A Free tem o mesmo visual e comportamento do aplicativo completo, com 14 opçõe
 
 ### Versão Completa
 
-Tudo da Free, mais os editores pesados:
+Tudo da Free, mais **todos** os editores pesados, por categoria:
 
-- **Editor de Cores VFX** — cor dos efeitos de cada personagem, com mistura de duas cores
-- **Skin, Skin Swapper e Mod de Skin Pronta** — recolorir, trocar e aplicar skins com preview 3D
-- **Modelo Customizado (FBX/GLB)** — seu próprio modelo 3D no jogo, com textura automática
-- **Troca e Modelador de Skill** — só visual, projétil e movimento
-- **Nameplate GIF, GUI/HUD, Tema e Título completos**
-- **Áudio, Voz e Emotes** personalizados
-- **Mapa completo** — texturas, céu/clima, iluminação e cenário 3D próprio
-- **Editar UAsset**, lote, presets/kits avançados e muito mais
+| Categoria | Editores da Completa |
+|---|---|
+| 🧍 Personagem e Modelo | Modelo Customizado **FBX/GLB** com textura automática · **Criador por Peças** · **Skin** · **Skin Swapper** · **Mod de Skin Pronta** · Troca de Mesh · **Emote Swapper** · **Mixamo** (dança/animação) · Música do Emote · Animação de Rosto · Pose de Seleção · Corrida e Pulo · Vitória e Pódio |
+| ⚡ Skill e Efeitos | **Troca de Skill** · **Modelador de Skill** · **Editor de Cores VFX** com mistura de duas cores · Efeitos de Status |
+| 🖼️ Interface | **Nameplate GIF** · **GUI/HUD** completo (layout e opacidade) · **Tema e Título** (com vídeo) · **Fonte** · **Tela de Carregamento** · Tela de Login · Loja · Gacha · Título de Evento · Temporada · Tela de Resultado · Ready/GO · Fundo e Cor do Chat · Ping/Marcador · **Minimapa** · Ícones de Item · Caixa de Item · Cartão de Jogador e de Amigo · Fundo de Perfil · Agência · Briefing · Créditos · Tela de Configurações · Texto dos Menus · Seleção de Personagem · Espectador · Treino · Contorno e Sombra · Aviso e Erro |
+| 🔊 Áudio e Voz | **Editor de Áudio** · **Troca de Voz** · Áudio de Emote |
+| 🗺️ Mapa e Lobby | **Texturas do Mapa** · **Map Viewer 3D** · **Céu e Clima** · **Iluminação** · **Cenário 3D próprio** no Fundo do Lobby · **Troca de Mapa** · Lobby completo e Luz do Lobby |
+| 🛠️ Ferramentas avançadas | **Editar UAsset** (JSON e formatos internos) · **Extrator de Personagem completo** · **Lote** de texturas e imagens · **Kit e presets avançados** · Comparar · Biblioteca pessoal · Perfis, notas e backup de mods · Histórico e desfazer · Benchmark · Detector de integridade · Jogar sem mods · Painel externo e atalhos · Modo Streamer · Paleta de cores |
 
-> A versão completa chega em breve. Fique de olho no canal do Henri para as novidades.
+> Troca e Modelador de Skill são só visual, projétil e movimento. A versão completa chega em breve; fique de olho no canal do Henri.
 
 ### Regras da casa
 
@@ -87,18 +87,18 @@ The Free version has the same look and behavior as the complete app, with 14 sim
 
 ### Complete version
 
-Everything in Free, plus the heavy editors:
+Everything in Free, plus **all** the heavy editors, by category:
 
-- **VFX Color Editor** — effect colors for every character, with two-color mixing
-- **Skin, Skin Swapper and Ready Skin Mod** — recolor, swap and apply skins with 3D preview
-- **Custom Model (FBX/GLB)** — your own 3D model in game, with automatic textures
-- **Skill Swap and Skill Modeler** — visual, projectile and movement only
-- **Nameplate GIF, GUI/HUD, full Theme and Title**
-- **Custom Audio, Voice and Emotes**
-- **Full map tools** — textures, sky/weather, lighting and your own 3D scenery
-- **UAsset editing**, batch tools, advanced presets/kits and much more
+| Category | Complete editors |
+|---|---|
+| 🧍 Character & Model | **Custom Model FBX/GLB** with automatic textures · **Piece Builder** · **Skin** · **Skin Swapper** · **Ready Skin Mod** · Mesh Swap · **Emote Swapper** · **Mixamo** (dance/animation) · Emote Music · Face Animation · Selection Pose · Run & Jump · Victory & Podium |
+| ⚡ Skill & Effects | **Skill Swap** · **Skill Modeler** · **VFX Color Editor** with two-color mixing · Status Effects |
+| 🖼️ Interface | **Nameplate GIF** · full **GUI/HUD** (layout and opacity) · **Theme & Title** (with video) · **Font** · **Loading Screen** · Login Screen · Shop · Gacha · Event Title · Season · Result Screen · Ready/GO · Chat Background & Color · Ping/Marker · **Minimap** · Item Icons · Item Box · Player & Friend Card · Profile Background · Agency · Briefing · Credits · Settings Screen · Menu Text · Character Select · Spectator · Training · Outline & Shadow · Notice & Error |
+| 🔊 Audio & Voice | **Audio Editor** · **Voice Swap** · Emote Audio |
+| 🗺️ Map & Lobby | **Map Textures** · **3D Map Viewer** · **Sky & Weather** · **Lighting** · your own **3D scenery** in the Lobby Background · **Map Swap** · full Lobby and Lobby Light |
+| 🛠️ Advanced tools | **UAsset editing** (JSON and internal formats) · **Full Character Extractor** · texture/image **Batch** · **Kits & advanced presets** · Compare · Personal library · Mod profiles, notes and backup · History & undo · Benchmark · Integrity detector · Play without mods · External panel & shortcuts · Streamer Mode · Color palette |
 
-> The complete version is coming soon. Follow Henri's channel for updates.
+> Skill Swap and Skill Modeler are visual, projectile and movement only. The complete version is coming soon; follow Henri's channel.
 
 ### House rules
 
@@ -138,18 +138,18 @@ La versión Free tiene el mismo aspecto y comportamiento que la aplicación comp
 
 ### Versión Completa
 
-Todo lo de la Free, más los editores pesados:
+Todo lo de la Free, más **todos** los editores pesados, por categoría:
 
-- **Editor de Colores VFX** — color de los efectos de cada personaje, con mezcla de dos colores
-- **Skin, Skin Swapper y Mod de Skin Lista** — recolorear, intercambiar y aplicar skins con vista previa 3D
-- **Modelo Personalizado (FBX/GLB)** — tu propio modelo 3D en el juego, con textura automática
-- **Intercambio y Modelador de Skill** — solo visual, proyectil y movimiento
-- **Nameplate GIF, GUI/HUD, Tema y Título completos**
-- **Audio, Voz y Emotes** personalizados
-- **Mapa completo** — texturas, cielo/clima, iluminación y escenario 3D propio
-- **Editar UAsset**, lote, presets/kits avanzados y mucho más
+| Categoría | Editores de la Completa |
+|---|---|
+| 🧍 Personaje y Modelo | **Modelo Personalizado FBX/GLB** con textura automática · **Creador por Piezas** · **Skin** · **Skin Swapper** · **Mod de Skin Lista** · Intercambio de Mesh · **Emote Swapper** · **Mixamo** (baile/animación) · Música del Emote · Animación Facial · Pose de Selección · Carrera y Salto · Victoria y Podio |
+| ⚡ Skill y Efectos | **Intercambio de Skill** · **Modelador de Skill** · **Editor de Colores VFX** con mezcla de dos colores · Efectos de Estado |
+| 🖼️ Interfaz | **Nameplate GIF** · **GUI/HUD** completo (diseño y opacidad) · **Tema y Título** (con video) · **Fuente** · **Pantalla de Carga** · Pantalla de Login · Tienda · Gacha · Título de Evento · Temporada · Pantalla de Resultado · Ready/GO · Fondo y Color del Chat · Ping/Marcador · **Minimapa** · Iconos de Ítem · Caja de Ítem · Tarjeta de Jugador y de Amigo · Fondo de Perfil · Agencia · Briefing · Créditos · Pantalla de Ajustes · Texto de Menús · Selección de Personaje · Espectador · Entrenamiento · Contorno y Sombra · Aviso y Error |
+| 🔊 Audio y Voz | **Editor de Audio** · **Intercambio de Voz** · Audio de Emote |
+| 🗺️ Mapa y Lobby | **Texturas del Mapa** · **Visor de Mapa 3D** · **Cielo y Clima** · **Iluminación** · tu propio **escenario 3D** en el Fondo del Lobby · **Intercambio de Mapa** · Lobby completo y Luz del Lobby |
+| 🛠️ Herramientas avanzadas | **Editar UAsset** (JSON y formatos internos) · **Extractor de Personaje completo** · **Lote** de texturas e imágenes · **Kit y presets avanzados** · Comparar · Biblioteca personal · Perfiles, notas y copia de mods · Historial y deshacer · Benchmark · Detector de integridad · Jugar sin mods · Panel externo y atajos · Modo Streamer · Paleta de colores |
 
-> La versión completa llega pronto. Sigue el canal de Henri para las novedades.
+> El Intercambio y el Modelador de Skill son solo visual, proyectil y movimiento. La versión completa llega pronto; sigue el canal de Henri.
 
 ### Reglas de la casa
 
