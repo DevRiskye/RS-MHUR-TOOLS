@@ -5,6 +5,16 @@ Lançamento oficial: **02/01/2027**
 
 > Página oficial do projeto. O aplicativo ainda não está disponível para download aqui — esta página é só a apresentação. Nada do código-fonte do app é publicado neste repositório.
 
+
+## Vídeo de apresentação
+
+
+
+https://github.com/user-attachments/assets/0bc3ea58-ac62-4162-8c84-f23bb2c5ebd4
+
+
+
+
 ## O que é
 
 O RS MHUR TOOLS reúne dezenas de editores visuais para personalizar o My Hero Ultra Rumble sem precisar mexer em arquivo na mão: você escolhe, vê o preview em tempo real, clica em criar e o mod sai pronto.
