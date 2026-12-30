@@ -16,6 +16,14 @@
 
 https://github.com/user-attachments/assets/0bc3ea58-ac62-4162-8c84-f23bb2c5ebd4
 
+## 🎬 Vídeo da versão Free / Free version video / Video de la versión Free
+
+
+https://github.com/user-attachments/assets/eca3c884-8424-401c-9ecd-4b1f7a558bdf
+
+
+
+
 ---
 
 ## 🇧🇷 Português (BR)
