@@ -8,9 +8,9 @@
 
 > ⚠️ **Beta experimental** · Lançamento oficial: **02/01/2027** · Official launch: **January 2, 2027** · Lanzamiento oficial: **02/01/2027**
 >
-> Esta é a página oficial de apresentação do projeto. O download ainda não está liberado aqui. Nenhum código-fonte do aplicativo é publicado neste repositório.
-> This is the project's official presentation page. Downloads are not available here yet. No application source code is published in this repository.
-> Esta es la página oficial de presentación del proyecto. La descarga aún no está disponible aquí. Ningún código fuente de la aplicación se publica en este repositorio.
+> Esta é a página oficial de apresentação do projeto. A **Free beta já está disponível para baixar** na release [v0.1.0-beta-free](https://github.com/DevRiskye/RS-MHUR-TOOLS/releases/tag/v0.1.0-beta-free) — abre sem licença e sem conta obrigatória. Site oficial: https://rs-mhur-tools.pages.dev/ · Nenhum código-fonte do aplicativo é publicado neste repositório.
+> This is the project's official presentation page. The **Free beta is already available to download** in the [v0.1.0-beta-free](https://github.com/DevRiskye/RS-MHUR-TOOLS/releases/tag/v0.1.0-beta-free) release — it opens with no license and no required account. Official site: https://rs-mhur-tools.pages.dev/ · No application source code is published in this repository.
+> Esta es la página oficial de presentación del proyecto. La **Free beta ya está disponible para descargar** en la release [v0.1.0-beta-free](https://github.com/DevRiskye/RS-MHUR-TOOLS/releases/tag/v0.1.0-beta-free) — se abre sin licencia y sin cuenta obligatoria. Sitio oficial: https://rs-mhur-tools.pages.dev/ · Ningún código fuente de la aplicación se publica en este repositorio.
 
 ## 🎬 Vídeo de apresentação / Presentation video / Video de presentación
 
@@ -35,6 +35,10 @@ O **RS MHUR TOOLS** reúne dezenas de editores visuais para personalizar o My He
 ### Versão Free
 
 A Free tem o mesmo visual e comportamento do aplicativo completo, com 14 opções simples:
+
+⬇️ **[Baixar a Free beta (Windows)](https://github.com/DevRiskye/RS-MHUR-TOOLS/releases/tag/v0.1.0-beta-free)** · Site oficial: https://rs-mhur-tools.pages.dev/
+
+É um beta experimental e pode ter bugs — faça backup antes de usar. O Windows pode mostrar aviso de aplicativo não reconhecido (SmartScreen) e o antivírus pode estranhar o .exe novo, porque ele ainda não tem assinatura de código; baixe só daqui ou do site oficial e nunca desligue o antivírus. Na atualização de **06/01/2027**, a Free ganha o editor FBX e o Editor de Cores VFX.
 
 | Categoria | O que vem na Free |
 |---|---|
@@ -87,6 +91,10 @@ Projeto de fã, sem afiliação com a Bandai Namco ou com os criadores de My Her
 
 The Free version has the same look and behavior as the complete app, with 14 simple options:
 
+⬇️ **[Download the Free beta (Windows)](https://github.com/DevRiskye/RS-MHUR-TOOLS/releases/tag/v0.1.0-beta-free)** · Official site: https://rs-mhur-tools.pages.dev/
+
+It is an experimental beta and may have bugs — back up before using it. Windows may show an unrecognized-app warning (SmartScreen) and antivirus may flag the new .exe because it is not code-signed yet; download only from here or the official site and never turn your antivirus off. In the **January 6, 2027** update, Free gains the FBX editor and the VFX Color Editor.
+
 | Category | What's in Free |
 |---|---|
 | 🛠️ Mods & Tools | Mod Manager · Diagnose · Merge Mods · Basic Extractor · Download |
@@ -137,6 +145,10 @@ Fan project, not affiliated with Bandai Namco or the creators of My Hero Academi
 ### Versión Free
 
 La versión Free tiene el mismo aspecto y comportamiento que la aplicación completa, con 14 opciones simples:
+
+⬇️ **[Descargar la Free beta (Windows)](https://github.com/DevRiskye/RS-MHUR-TOOLS/releases/tag/v0.1.0-beta-free)** · Sitio oficial: https://rs-mhur-tools.pages.dev/
+
+Es una beta experimental y puede tener errores — haz copia de seguridad antes de usarla. Windows puede mostrar aviso de aplicación no reconocida (SmartScreen) y el antivirus puede marcar el .exe nuevo porque aún no tiene firma de código; descarga solo desde aquí o el sitio oficial y nunca apagues el antivirus. En la actualización del **06/01/2027**, la Free gana el editor FBX y el Editor de Colores VFX.
 
 | Categoría | Qué incluye la Free |
 |---|---|
